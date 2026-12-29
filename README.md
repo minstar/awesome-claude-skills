@@ -190,6 +190,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [swiftui-design-skill](https://github.com/wholiver/swiftui-design-skill) - SwiftUI 前端设计 skill — 反 AI Slop 六条铁律、设计方向顾问、品牌资产协议、五维评审。支持 Claude Code / Cursor / Codex / OpenCode 等全部 AI agent 平台。 *By [@wholiver](https://github.com/wholiver)*
 - [Pixelbin-Media-Generation](https://github.com/anandpareek-hub/pixelbin-claude-skill) - Generate and edit images & videos with 85+ API portfolio and build visually appealing website pages
 
+- [llm-finops-calculator](https://github.com/minstar/haru-tools/tree/main/skills/llm-finops-calculator) - Calculate production LLM API budgets across GPT-4.1, Claude Sonnet 4, Gemini 2.5, and DeepSeek-V3, prompt-caching TTL break-even hit rates, and quadratic O(N^2) multi-step search agent costs with pre-filled interactive deep-links.
 ### Productivity & Organization
 
 - [File Organizer](./file-organizer/) - Intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures.
